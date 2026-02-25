@@ -1,0 +1,12 @@
+public class Animal {
+    protected String nombre;
+    protected int edad;
+
+    public Animoal(String nombre, int edad){
+        this.nombre = nombre;
+        this.edad = edad;
+    }
+    public void hacerSonido(){
+        System.out.println("El animal hace un sonido");
+    }
+}
